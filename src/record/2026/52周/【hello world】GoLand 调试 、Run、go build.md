@@ -8,7 +8,7 @@ func main() {
 ```
 
 ## 二、运行代码 & 调试代码
-![alt text](image.png)
+![alt text](./images/go-hello-world.png)
 
 ## 三、运行指令
 **打包成 exe 文件**
