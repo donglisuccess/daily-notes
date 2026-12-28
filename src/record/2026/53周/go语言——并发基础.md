@@ -41,4 +41,4 @@ func main() {
 ```
 在每一个执行方法前需要增加`go`关键字。每次遇到这个都会再开一个协程去运行这个方法中的内容。
 **但是现在出现一个问题**：
-`waitFiveSecond`和`waitTenSecond`两个方法都在主进程中调用，主进程执行完毕后，就会退出，所以此时就无法输出`waitTenSecond end`和`waitFiveSecond end`。
+`waitFiveSecond`和`waitTenSecond`两个方法都在主进程中调用，主进程执行完毕后，就会退出，所以此时就无法输出`waitTenSecond end`和`waitFiveSecond end`，此时需要主进程不退出，加上`fmt.Scanln()`
