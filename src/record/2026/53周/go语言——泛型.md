@@ -58,7 +58,7 @@ func min[T cmp.Ordered](a T, b T) T {
 	return a
 }
 ```
-`cmp.Ordered`的实现：
+`cmp.Ordered`的源码实现：
 ```go
 type Ordered interface {
 	~int | ~int8 | ~int16 | ~int32 | ~int64 |
